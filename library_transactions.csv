@@ -1,0 +1,351 @@
+Transaction ID,Date,Time,User ID,Book Title,Genre,Borrowing Duration (Days)
+TXN00158,2024-09-29,15:35:48,U1677,Brief Answers to the Big Questions - Edition 3,Non-Fiction,8
+TXN00342,2024-03-28,22:30:18,U1471,How to Win Friends and Influence People - Edition 3,Mystery,4
+TXN00316,2024-12-02,17:33:21,U1229,Sapiens - Edition 1,Mystery,8
+TXN00235,2024-06-11,17:13:13,U1722,"Thinking, Fast and Slow - Edition 1",Fantasy,5
+TXN00156,2024-02-22,10:58:49,U1870,How to Win Friends and Influence People - Edition 2,Children,6
+TXN00275,2024-10-14,11:56:32,U1937,The Subtle Art of Not Giving a F*ck - Edition 1,History,11
+TXN00305,2024-12-01,23:41:56,U1898,The Pragmatic Programmer - Edition 3,History,4
+TXN00228,2024-03-10,02:32:30,U1282,"Thinking, Fast and Slow - Edition 3",Mystery,8
+TXN00279,2024-04-30,19:34:17,U1138,"Thinking, Fast and Slow - Edition 1",Technology,3
+TXN00186,2024-09-01,04:09:13,U1841,Deep Work - Edition 2,Fantasy,15
+TXN00076,2024-06-27,02:30:16,U1900,Atomic Habits - Edition 1,Mystery,5
+TXN00125,2024-10-13,21:40:47,U1324,The Girl with the Dragon Tattoo - Edition 2,Children,7
+TXN00169,2024-10-11,00:22:10,U1529,The Alchemist - Edition 1,Non-Fiction,6
+TXN00127,2024-03-22,17:16:56,U1460,Atomic Habits - Edition 2,History,6
+TXN00174,2024-07-07,17:13:51,U1566,The Pragmatic Programmer - Edition 1,Mystery,8
+TXN00040,2024-09-29,04:34:43,U1131,How to Win Friends and Influence People - Edition 1,Technology,3
+TXN00298,2024-06-03,16:40:36,U1658,The Silent Patient - Edition 2,Fiction,3
+TXN00078,2024-11-09,23:48:37,U1541,The Silent Patient - Edition 1,Self-Help,6
+TXN00057,2024-02-08,16:08:02,U1827,The Pragmatic Programmer - Edition 3,Non-Fiction,5
+TXN00119,2024-05-05,17:17:57,U1625,Deep Work - Edition 2,Technology,6
+TXN00234,2024-10-19,13:56:36,U1239,"Thinking, Fast and Slow - Edition 3",Fiction,14
+TXN00046,2024-10-10,08:22:41,U1602,The Alchemist - Edition 3,Fiction,6
+TXN00183,2024-05-29,04:35:51,U1653,Clean Code - Edition 2,Non-Fiction,7
+TXN00273,2024-10-26,13:52:21,U1842,The Subtle Art of Not Giving a F*ck - Edition 2,Mystery,6
+TXN00083,2024-09-07,09:08:34,U1927,Deep Work - Edition 1,Non-Fiction,7
+TXN00026,2024-10-25,14:32:30,U1370,The Alchemist - Edition 3,Science,11
+TXN00239,2024-01-08,05:14:54,U1419,The Subtle Art of Not Giving a F*ck - Edition 3,Science,6
+TXN00010,2024-11-05,09:37:51,U1826,The Silent Patient - Edition 3,Technology,5
+TXN00094,2024-01-13,06:31:49,U1754,Brief Answers to the Big Questions - Edition 1,Fantasy,7
+TXN00196,2024-03-21,00:05:50,U1418,The Girl with the Dragon Tattoo - Edition 2,Children,11
+TXN00295,2024-02-28,02:18:50,U1487,The Girl with the Dragon Tattoo - Edition 2,Mystery,4
+TXN00178,2024-04-08,07:52:41,U1756,Clean Code - Edition 1,Biography,7
+TXN00023,2024-12-01,18:10:35,U1405,The Subtle Art of Not Giving a F*ck - Edition 3,Technology,4
+TXN00120,2024-07-31,22:55:44,U1589,The Alchemist - Edition 1,Fantasy,8
+TXN00283,2024-04-21,16:08:35,U1455,Atomic Habits - Edition 1,Mystery,13
+TXN00056,2024-08-04,06:40:50,U1285,The Girl with the Dragon Tattoo - Edition 3,History,4
+TXN00043,2024-12-31,11:20:57,U1408,How to Win Friends and Influence People - Edition 1,Mystery,2
+TXN00031,2024-12-14,04:10:14,U1698,The Pragmatic Programmer - Edition 2,Biography,9
+TXN00209,2024-10-22,01:27:53,U1781,Educated - Edition 3,Technology,10
+TXN00310,2024-02-16,03:06:28,U1095,The Girl with the Dragon Tattoo - Edition 1,Non-Fiction,8
+TXN00114,2024-11-06,23:50:13,U1329,The Girl with the Dragon Tattoo - Edition 3,Technology,5
+TXN00085,2024-01-02,12:08:39,U1789,Sapiens - Edition 3,Biography,8
+TXN00338,2024-02-06,14:27:24,U1882,The Silent Patient - Edition 3,Fantasy,4
+TXN00006,2024-08-02,08:01:33,U1459,The Power of Habit - Edition 2,Biography,4
+TXN00250,2024-11-08,13:55:40,U1634,How to Win Friends and Influence People - Edition 2,History,6
+TXN00153,2024-03-24,11:19:28,U1110,The Power of Habit - Edition 2,Fiction,9
+TXN00058,2024-01-26,23:44:37,U1553,The Silent Patient - Edition 1,Non-Fiction,11
+TXN00289,2024-04-16,21:20:58,U1221,The Alchemist - Edition 3,Mystery,2
+TXN00074,2024-08-22,22:36:56,U1576,Sapiens - Edition 1,Non-Fiction,3
+TXN00324,2024-02-16,19:18:51,U1220,"Thinking, Fast and Slow - Edition 1",Fantasy,9
+TXN00339,2024-01-10,16:44:20,U1943,Deep Work - Edition 2,Mystery,2
+TXN00004,2024-02-17,07:57:37,U1238,Clean Code - Edition 3,Children,7
+TXN00109,2024-09-16,11:15:38,U1682,"Thinking, Fast and Slow - Edition 3",Mystery,5
+TXN00110,2024-07-25,10:45:52,U1567,Sapiens - Edition 3,History,7
+TXN00241,2024-11-15,14:28:18,U1665,Deep Work - Edition 3,Mystery,10
+TXN00286,2024-08-20,03:20:15,U1678,The Alchemist - Edition 2,Children,3
+TXN00047,2024-02-06,22:58:39,U1060,The Alchemist - Edition 3,Non-Fiction,7
+TXN00204,2024-12-18,11:04:17,U1716,"Thinking, Fast and Slow - Edition 2",Biography,9
+TXN00073,2024-08-22,11:30:41,U1951,Deep Work - Edition 2,Fiction,8
+TXN00115,2024-08-14,07:46:50,U1523,Clean Code - Edition 1,Science,9
+TXN00177,2024-04-08,11:29:19,U1122,The Pragmatic Programmer - Edition 2,Science,8
+TXN00034,2024-04-01,18:29:02,U1934,Sapiens - Edition 1,Biography,10
+TXN00064,2024-10-23,19:44:26,U1062,The Hobbit - Edition 3,Fiction,9
+TXN00340,2024-10-21,15:37:47,U1587,"Thinking, Fast and Slow - Edition 2",Fantasy,5
+TXN00077,2024-05-25,05:44:36,U1448,The Pragmatic Programmer - Edition 2,Biography,3
+TXN00095,2024-12-08,09:02:07,U1273,Educated - Edition 2,Non-Fiction,9
+TXN00182,2024-05-20,01:39:25,U1997,Deep Work - Edition 1,Self-Help,8
+TXN00180,2024-04-09,10:47:09,U1232,Brief Answers to the Big Questions - Edition 3,Science,6
+TXN00200,2024-12-04,07:12:08,U1435,Sapiens - Edition 2,Self-Help,10
+TXN00327,2024-03-20,05:43:52,U1772,The Subtle Art of Not Giving a F*ck - Edition 1,Fiction,4
+TXN00229,2024-09-16,09:43:38,U1840,The Silent Patient - Edition 1,Biography,4
+TXN00079,2024-06-02,03:46:17,U1961,Sapiens - Edition 3,Biography,6
+TXN00091,2024-04-17,09:05:06,U1682,Sapiens - Edition 1,Mystery,5
+TXN00017,2024-04-17,09:43:13,U1718,How to Win Friends and Influence People - Edition 2,Non-Fiction,5
+TXN00067,2024-04-05,02:29:41,U1609,Deep Work - Edition 2,History,7
+TXN00288,2024-03-05,20:33:20,U1210,Deep Work - Edition 2,Self-Help,1
+TXN00008,2024-05-22,05:39:39,U1220,Brief Answers to the Big Questions - Edition 1,Non-Fiction,2
+TXN00111,2024-08-03,13:48:15,U1693,Educated - Edition 3,Children,7
+TXN00203,2024-10-18,10:30:28,U1449,Sapiens - Edition 2,Technology,8
+TXN00311,2024-07-09,04:44:14,U1569,Deep Work - Edition 1,Children,7
+TXN00313,2024-07-29,12:52:26,U1894,How to Win Friends and Influence People - Edition 1,Fantasy,11
+TXN00138,2024-10-06,21:57:49,U1919,The Alchemist - Edition 3,Technology,1
+TXN00154,2024-06-08,20:57:50,U1693,"Thinking, Fast and Slow - Edition 1",Fantasy,8
+TXN00102,2024-10-24,09:39:55,U1039,Sapiens - Edition 1,Children,8
+TXN00263,2024-11-17,03:32:15,U1925,The Subtle Art of Not Giving a F*ck - Edition 2,Fiction,5
+TXN00061,2024-07-13,00:04:42,U1399,Atomic Habits - Edition 2,Technology,9
+TXN00347,2024-09-28,18:34:00,U1198,Brief Answers to the Big Questions - Edition 2,Mystery,6
+TXN00249,2024-10-16,06:33:20,U1174,Educated - Edition 3,Non-Fiction,9
+TXN00251,2024-09-11,21:13:55,U1146,The Alchemist - Edition 3,Technology,9
+TXN00211,2024-10-26,15:52:12,U1650,Clean Code - Edition 2,Non-Fiction,11
+TXN00315,2024-02-23,21:02:28,U1519,The Alchemist - Edition 2,Science,7
+TXN00018,2024-11-07,23:07:07,U1175,The Pragmatic Programmer - Edition 2,History,6
+TXN00141,2024-03-25,17:01:01,U1941,Sapiens - Edition 3,Children,5
+TXN00025,2024-10-02,09:33:58,U1764,The Power of Habit - Edition 2,Fantasy,8
+TXN00308,2024-06-09,15:32:16,U1320,How to Win Friends and Influence People - Edition 1,Biography,9
+TXN00332,2024-09-06,19:11:06,U1683,The Hobbit - Edition 2,Fiction,2
+TXN00223,2024-10-09,14:51:16,U1095,The Alchemist - Edition 3,Non-Fiction,7
+TXN00240,2024-02-08,17:05:37,U1800,Atomic Habits - Edition 2,Mystery,6
+TXN00346,2024-06-19,06:07:17,U1078,Clean Code - Edition 3,Non-Fiction,9
+TXN00198,2024-12-27,10:17:36,U1719,The Girl with the Dragon Tattoo - Edition 3,Non-Fiction,6
+TXN00133,2024-02-02,15:06:17,U1417,Brief Answers to the Big Questions - Edition 1,Self-Help,4
+TXN00259,2024-12-03,14:24:39,U1281,The Silent Patient - Edition 1,Children,8
+TXN00329,2024-09-05,22:06:10,U1452,"Thinking, Fast and Slow - Edition 3",Biography,2
+TXN00335,2024-05-10,10:32:18,U1335,Sapiens - Edition 2,Fiction,11
+TXN00020,2024-04-22,11:48:24,U1863,Deep Work - Edition 1,History,6
+TXN00140,2024-07-18,12:14:17,U1684,How to Win Friends and Influence People - Edition 2,Fantasy,11
+TXN00080,2024-02-29,03:53:49,U1760,The Pragmatic Programmer - Edition 3,Science,8
+TXN00117,2024-06-20,03:24:00,U1838,Atomic Habits - Edition 1,Biography,8
+TXN00019,2024-03-24,16:49:49,U1388,Atomic Habits - Edition 3,Self-Help,9
+TXN00224,2024-08-24,04:16:36,U1663,Educated - Edition 1,Technology,9
+TXN00105,2024-04-07,09:16:26,U1045,The Girl with the Dragon Tattoo - Edition 1,Fiction,8
+TXN00272,2024-03-04,16:33:29,U1377,How to Win Friends and Influence People - Edition 2,Biography,11
+TXN00032,2024-11-24,12:23:07,U1114,The Hobbit - Edition 1,Fantasy,6
+TXN00255,2024-06-02,23:15:46,U1985,The Girl with the Dragon Tattoo - Edition 1,Biography,6
+TXN00149,2024-01-16,09:00:11,U1204,The Silent Patient - Edition 2,Children,8
+TXN00181,2024-06-03,00:30:54,U1725,The Pragmatic Programmer - Edition 2,Science,5
+TXN00333,2024-04-22,14:23:27,U1613,Deep Work - Edition 1,Fiction,10
+TXN00306,2024-08-08,16:26:26,U1909,The Alchemist - Edition 3,Fantasy,4
+TXN00266,2024-07-31,06:23:41,U1205,Sapiens - Edition 3,Self-Help,6
+TXN00164,2024-06-14,08:56:17,U1850,Deep Work - Edition 3,Biography,3
+TXN00060,2024-04-19,14:36:05,U1924,Deep Work - Edition 1,Science,3
+TXN00148,2024-06-28,08:09:49,U1665,Deep Work - Edition 2,Fiction,8
+TXN00293,2024-05-01,21:26:22,U1331,The Silent Patient - Edition 2,Science,3
+TXN00112,2024-10-18,10:57:26,U1415,The Pragmatic Programmer - Edition 3,Fiction,4
+TXN00146,2024-06-21,13:48:12,U1284,"Thinking, Fast and Slow - Edition 3",Biography,14
+TXN00016,2024-11-21,13:16:59,U1166,Brief Answers to the Big Questions - Edition 3,Mystery,12
+TXN00221,2024-08-12,17:38:52,U1124,The Silent Patient - Edition 2,Children,3
+TXN00007,2024-01-04,05:48:46,U1714,The Girl with the Dragon Tattoo - Edition 1,Mystery,12
+TXN00254,2024-02-07,16:04:58,U1967,Brief Answers to the Big Questions - Edition 2,Children,5
+TXN00232,2024-06-19,20:05:40,U1781,The Pragmatic Programmer - Edition 2,Fantasy,12
+TXN00011,2024-10-01,04:32:41,U1996,"Thinking, Fast and Slow - Edition 1",Non-Fiction,7
+TXN00159,2024-09-16,23:34:34,U1349,The Silent Patient - Edition 1,Fantasy,6
+TXN00278,2024-01-20,11:04:53,U1504,Sapiens - Edition 2,Non-Fiction,9
+TXN00082,2024-04-14,23:05:30,U1873,Atomic Habits - Edition 2,Self-Help,5
+TXN00220,2024-04-14,09:43:23,U1562,Sapiens - Edition 3,Biography,4
+TXN00197,2024-08-28,10:36:15,U1033,The Alchemist - Edition 3,Biography,7
+TXN00173,2024-12-20,08:51:30,U1313,How to Win Friends and Influence People - Edition 1,Children,11
+TXN00176,2024-05-18,11:09:49,U1257,The Alchemist - Edition 3,Non-Fiction,7
+TXN00233,2024-08-21,11:42:56,U1890,The Alchemist - Edition 1,History,7
+TXN00330,2024-04-20,18:39:14,U1116,Brief Answers to the Big Questions - Edition 2,Fantasy,6
+TXN00093,2024-05-01,05:54:59,U1999,Educated - Edition 3,Fantasy,7
+TXN00070,2024-08-02,23:56:03,U1597,The Power of Habit - Edition 1,Self-Help,5
+TXN00302,2024-11-15,23:02:58,U1599,The Pragmatic Programmer - Edition 3,Mystery,4
+TXN00097,2024-04-12,16:45:32,U1358,The Hobbit - Edition 2,History,9
+TXN00144,2024-03-10,16:48:35,U1186,Deep Work - Edition 1,Biography,9
+TXN00268,2024-05-11,17:32:36,U1990,The Hobbit - Edition 1,Mystery,3
+TXN00098,2024-04-24,00:51:41,U1675,The Alchemist - Edition 1,Fantasy,8
+TXN00345,2024-07-21,11:17:48,U1763,Brief Answers to the Big Questions - Edition 1,History,4
+TXN00069,2024-10-23,21:38:44,U1040,The Subtle Art of Not Giving a F*ck - Edition 1,Non-Fiction,10
+TXN00024,2024-03-14,09:38:38,U1142,Atomic Habits - Edition 1,Self-Help,7
+TXN00038,2024-07-04,11:11:46,U1245,Deep Work - Edition 1,History,7
+TXN00145,2024-07-13,11:55:06,U1216,The Girl with the Dragon Tattoo - Edition 3,Mystery,6
+TXN00123,2024-08-25,01:49:42,U1570,Atomic Habits - Edition 1,Non-Fiction,9
+TXN00068,2024-07-25,04:21:53,U1964,The Power of Habit - Edition 1,History,13
+TXN00280,2024-07-08,19:40:04,U1429,The Power of Habit - Edition 2,Science,8
+TXN00290,2024-03-16,21:41:56,U1002,Atomic Habits - Edition 3,Science,7
+TXN00126,2024-09-15,15:32:13,U1850,The Pragmatic Programmer - Edition 3,Technology,6
+TXN00147,2024-02-11,17:07:24,U1019,The Pragmatic Programmer - Edition 2,Fiction,8
+TXN00194,2024-11-16,07:40:59,U1270,How to Win Friends and Influence People - Edition 1,Non-Fiction,6
+TXN00087,2024-01-05,04:04:23,U1077,How to Win Friends and Influence People - Edition 3,Science,6
+TXN00296,2024-09-19,21:36:52,U1111,The Girl with the Dragon Tattoo - Edition 2,Self-Help,6
+TXN00210,2024-09-22,23:43:14,U1452,Atomic Habits - Edition 3,Science,9
+TXN00297,2024-04-23,22:23:43,U1044,How to Win Friends and Influence People - Edition 1,Self-Help,8
+TXN00166,2024-11-08,13:47:54,U1344,The Silent Patient - Edition 2,Technology,4
+TXN00267,2024-07-06,19:19:39,U1513,Atomic Habits - Edition 3,Science,9
+TXN00168,2024-05-12,12:23:28,U1286,The Power of Habit - Edition 3,Biography,8
+TXN00246,2024-03-26,10:54:11,U1925,The Silent Patient - Edition 2,Fiction,8
+TXN00245,2024-02-20,23:04:26,U1720,Sapiens - Edition 1,Technology,7
+TXN00243,2024-10-04,01:18:25,U1632,Deep Work - Edition 2,History,5
+TXN00130,2024-12-31,10:24:10,U1240,Atomic Habits - Edition 3,Mystery,12
+TXN00039,2024-10-17,02:52:02,U1087,Clean Code - Edition 2,Non-Fiction,8
+TXN00012,2024-10-09,10:40:27,U1849,The Subtle Art of Not Giving a F*ck - Edition 2,Children,6
+TXN00226,2024-09-04,17:11:34,U1249,The Girl with the Dragon Tattoo - Edition 3,Self-Help,4
+TXN00184,2024-01-07,20:54:03,U1291,Clean Code - Edition 1,Technology,10
+TXN00113,2024-06-04,10:26:46,U1215,The Girl with the Dragon Tattoo - Edition 1,Children,4
+TXN00225,2024-05-29,18:31:38,U1722,Atomic Habits - Edition 3,Fantasy,9
+TXN00256,2024-08-21,10:59:59,U1203,"Thinking, Fast and Slow - Edition 1",Technology,8
+TXN00118,2024-04-25,07:15:00,U1150,The Silent Patient - Edition 2,Fiction,8
+TXN00323,2024-12-02,14:35:31,U1071,Educated - Edition 1,Fiction,8
+TXN00337,2024-09-29,08:22:41,U1512,The Pragmatic Programmer - Edition 3,Mystery,4
+TXN00326,2024-06-15,20:39:55,U1610,Deep Work - Edition 3,Fiction,5
+TXN00317,2024-10-11,13:22:56,U1117,Atomic Habits - Edition 3,Children,6
+TXN00165,2024-08-18,08:52:43,U1768,The Girl with the Dragon Tattoo - Edition 3,Children,6
+TXN00282,2024-07-27,10:11:06,U1033,How to Win Friends and Influence People - Edition 3,Mystery,8
+TXN00325,2024-08-20,12:24:41,U1161,Brief Answers to the Big Questions - Edition 3,Biography,9
+TXN00155,2024-04-11,02:46:01,U1606,How to Win Friends and Influence People - Edition 3,History,10
+TXN00238,2024-02-21,16:01:51,U1102,The Pragmatic Programmer - Edition 1,Technology,7
+TXN00003,2024-02-14,21:29:57,U1432,The Silent Patient - Edition 3,Fiction,6
+TXN00116,2024-12-03,03:05:14,U1290,Clean Code - Edition 3,Children,2
+TXN00248,2024-08-08,05:18:00,U1250,The Pragmatic Programmer - Edition 1,Fantasy,3
+TXN00195,2024-03-21,08:43:59,U1177,The Pragmatic Programmer - Edition 3,Non-Fiction,9
+TXN00281,2024-07-31,23:50:41,U1101,Clean Code - Edition 2,Children,5
+TXN00121,2024-09-10,14:33:03,U1249,Educated - Edition 1,Fiction,4
+TXN00287,2024-01-11,01:50:29,U1805,Brief Answers to the Big Questions - Edition 1,History,7
+TXN00199,2024-12-17,08:29:55,U1946,Atomic Habits - Edition 2,Children,5
+TXN00303,2024-07-14,21:45:01,U1543,The Hobbit - Edition 1,Technology,6
+TXN00128,2024-11-22,10:05:47,U1784,The Pragmatic Programmer - Edition 1,Technology,8
+TXN00075,2024-10-02,07:45:38,U1518,Atomic Habits - Edition 2,Science,4
+TXN00284,2024-02-20,13:22:27,U1557,The Subtle Art of Not Giving a F*ck - Edition 3,Mystery,7
+TXN00030,2024-08-27,19:15:52,U1257,The Pragmatic Programmer - Edition 3,Fiction,6
+TXN00084,2024-11-20,15:25:18,U1849,Atomic Habits - Edition 3,Fiction,6
+TXN00291,2024-03-07,19:40:07,U1256,Educated - Edition 3,Non-Fiction,8
+TXN00108,2024-11-15,11:25:45,U1679,Sapiens - Edition 2,Biography,5
+TXN00230,2024-06-01,21:22:11,U1593,How to Win Friends and Influence People - Edition 1,Technology,6
+TXN00212,2024-08-28,12:40:07,U1418,Brief Answers to the Big Questions - Edition 1,Mystery,4
+TXN00134,2024-08-26,15:08:16,U1063,The Alchemist - Edition 2,Fantasy,6
+TXN00185,2024-08-13,12:24:17,U1188,Deep Work - Edition 1,Biography,10
+TXN00257,2024-02-24,08:38:11,U1390,The Power of Habit - Edition 1,Mystery,5
+TXN00045,2024-04-25,02:19:52,U1346,The Silent Patient - Edition 2,Children,6
+TXN00322,2024-01-04,06:36:17,U1890,Educated - Edition 1,Children,5
+TXN00066,2024-03-21,02:04:15,U1983,Clean Code - Edition 3,Non-Fiction,5
+TXN00262,2024-11-21,06:55:20,U1635,Atomic Habits - Edition 2,Science,11
+TXN00086,2024-03-23,16:05:12,U1564,The Girl with the Dragon Tattoo - Edition 1,Self-Help,4
+TXN00187,2024-09-08,02:41:50,U1590,The Subtle Art of Not Giving a F*ck - Edition 2,Fiction,3
+TXN00071,2024-06-10,09:29:39,U1209,How to Win Friends and Influence People - Edition 1,Mystery,3
+TXN00160,2024-09-07,03:50:33,U1443,Brief Answers to the Big Questions - Edition 3,Technology,1
+TXN00013,2024-07-04,21:01:14,U1196,Deep Work - Edition 2,Fiction,10
+TXN00036,2024-07-10,05:52:54,U1552,The Pragmatic Programmer - Edition 1,Fiction,3
+TXN00029,2024-11-01,02:18:46,U1394,"Thinking, Fast and Slow - Edition 1",Children,10
+TXN00171,2024-12-19,17:20:02,U1661,Clean Code - Edition 2,Technology,6
+TXN00143,2024-10-15,00:59:12,U1085,The Subtle Art of Not Giving a F*ck - Edition 3,Fantasy,6
+TXN00151,2024-10-15,07:56:09,U1476,How to Win Friends and Influence People - Edition 3,Biography,6
+TXN00222,2024-05-02,05:45:58,U1318,The Pragmatic Programmer - Edition 3,Fiction,9
+TXN00132,2024-04-28,13:56:45,U1710,Educated - Edition 1,History,10
+TXN00247,2024-06-15,02:02:35,U1300,Brief Answers to the Big Questions - Edition 2,Mystery,9
+TXN00052,2024-06-30,15:25:19,U1420,The Girl with the Dragon Tattoo - Edition 3,Fiction,10
+TXN00096,2024-07-14,01:24:35,U1879,Clean Code - Edition 1,History,9
+TXN00269,2024-02-28,17:03:05,U1986,Deep Work - Edition 2,Science,9
+TXN00179,2024-10-28,19:06:05,U1611,The Hobbit - Edition 1,Non-Fiction,4
+TXN00205,2024-09-13,19:39:36,U1505,The Girl with the Dragon Tattoo - Edition 2,Non-Fiction,5
+TXN00124,2024-08-21,04:51:17,U1820,The Girl with the Dragon Tattoo - Edition 3,Self-Help,4
+TXN00042,2024-08-04,07:42:40,U1951,The Pragmatic Programmer - Edition 2,History,10
+TXN00090,2024-06-06,13:16:35,U1920,The Silent Patient - Edition 3,Mystery,6
+TXN00334,2024-04-14,10:58:27,U1968,The Alchemist - Edition 2,Science,8
+TXN00207,2024-11-05,09:06:56,U1026,Deep Work - Edition 3,History,8
+TXN00137,2024-06-01,14:11:56,U1873,"Thinking, Fast and Slow - Edition 3",Self-Help,4
+TXN00027,2024-09-17,17:58:06,U1093,Deep Work - Edition 1,Non-Fiction,3
+TXN00343,2024-02-15,15:54:00,U1864,Sapiens - Edition 1,History,5
+TXN00142,2024-09-30,00:58:54,U1928,"Thinking, Fast and Slow - Edition 2",Children,10
+TXN00292,2024-12-04,00:56:19,U1134,The Silent Patient - Edition 1,Mystery,11
+TXN00005,2024-01-14,20:26:03,U1203,The Subtle Art of Not Giving a F*ck - Edition 3,Self-Help,7
+TXN00001,2024-11-23,04:03:12,U1025,Atomic Habits - Edition 3,History,6
+TXN00328,2024-12-11,02:58:13,U1278,The Girl with the Dragon Tattoo - Edition 2,Fantasy,4
+TXN00300,2024-09-08,16:08:58,U1075,Deep Work - Edition 3,Mystery,14
+TXN00318,2024-04-25,15:37:24,U1865,The Pragmatic Programmer - Edition 3,Children,8
+TXN00101,2024-06-18,01:00:17,U1118,Atomic Habits - Edition 2,Science,9
+TXN00227,2024-03-15,13:57:57,U1195,The Power of Habit - Edition 3,Self-Help,3
+TXN00193,2024-01-31,22:11:45,U1983,Sapiens - Edition 1,History,7
+TXN00301,2024-11-07,05:24:02,U1067,Sapiens - Edition 3,Biography,8
+TXN00219,2024-11-14,18:08:58,U1640,The Girl with the Dragon Tattoo - Edition 2,Fiction,5
+TXN00214,2024-07-29,18:02:22,U1295,How to Win Friends and Influence People - Edition 1,Fantasy,6
+TXN00104,2024-11-06,18:37:13,U1118,"Thinking, Fast and Slow - Edition 1",Children,3
+TXN00172,2024-01-09,03:23:16,U1301,The Alchemist - Edition 3,Fantasy,7
+TXN00099,2024-06-17,10:08:37,U1885,Deep Work - Edition 2,Biography,8
+TXN00037,2024-11-02,11:48:07,U1500,The Silent Patient - Edition 2,Non-Fiction,5
+TXN00216,2024-05-09,11:46:12,U1118,"Thinking, Fast and Slow - Edition 2",Self-Help,6
+TXN00062,2024-05-26,15:24:04,U1713,The Pragmatic Programmer - Edition 3,Technology,6
+TXN00048,2024-01-17,12:01:49,U1072,Clean Code - Edition 3,History,7
+TXN00033,2024-03-21,16:31:10,U1003,Atomic Habits - Edition 2,Self-Help,10
+TXN00201,2024-04-25,23:34:46,U1152,Atomic Habits - Edition 3,Science,5
+TXN00312,2024-10-14,20:27:00,U1337,How to Win Friends and Influence People - Edition 1,Non-Fiction,10
+TXN00028,2024-03-19,22:50:40,U1163,How to Win Friends and Influence People - Edition 2,Fantasy,2
+TXN00276,2024-11-27,02:18:05,U1650,The Girl with the Dragon Tattoo - Edition 3,Biography,8
+TXN00231,2024-03-17,16:15:29,U1551,Clean Code - Edition 1,Mystery,5
+TXN00261,2024-05-26,08:22:42,U1621,Brief Answers to the Big Questions - Edition 2,History,4
+TXN00163,2024-08-26,15:51:31,U1845,The Power of Habit - Edition 2,Biography,4
+TXN00299,2024-09-02,14:37:20,U1436,How to Win Friends and Influence People - Edition 2,Non-Fiction,4
+TXN00139,2024-04-22,09:56:14,U1446,Clean Code - Edition 2,Fiction,8
+TXN00063,2024-03-20,06:54:50,U1303,The Alchemist - Edition 2,Fiction,9
+TXN00136,2024-10-21,13:50:57,U1488,The Silent Patient - Edition 1,Mystery,16
+TXN00129,2024-11-16,08:42:38,U1281,The Girl with the Dragon Tattoo - Edition 2,Non-Fiction,5
+TXN00009,2024-02-17,13:49:57,U1099,Brief Answers to the Big Questions - Edition 2,Mystery,7
+TXN00065,2024-01-26,21:16:09,U1488,Clean Code - Edition 3,Self-Help,16
+TXN00015,2024-04-29,03:40:38,U1389,Atomic Habits - Edition 3,Technology,6
+TXN00157,2024-03-02,20:36:17,U1801,The Silent Patient - Edition 3,Mystery,7
+TXN00041,2024-10-08,06:00:43,U1271,The Pragmatic Programmer - Edition 1,Children,7
+TXN00321,2024-12-25,11:14:59,U1943,Brief Answers to the Big Questions - Edition 1,Mystery,6
+TXN00285,2024-02-01,14:29:44,U1282,The Alchemist - Edition 1,Non-Fiction,8
+TXN00217,2024-01-01,23:56:40,U1890,The Pragmatic Programmer - Edition 2,Technology,4
+TXN00304,2024-09-15,22:02:34,U1440,Sapiens - Edition 1,Non-Fiction,8
+TXN00237,2024-03-05,18:17:16,U1988,The Power of Habit - Edition 2,Mystery,5
+TXN00208,2024-12-11,20:56:32,U1601,The Silent Patient - Edition 2,Biography,6
+TXN00213,2024-12-09,03:48:30,U1878,Educated - Edition 2,Mystery,5
+TXN00319,2024-11-10,23:23:59,U1570,The Silent Patient - Edition 2,Children,8
+TXN00252,2024-11-22,09:14:49,U1470,Atomic Habits - Edition 2,Fiction,5
+TXN00341,2024-05-28,04:11:36,U1414,The Silent Patient - Edition 2,Mystery,10
+TXN00320,2024-12-02,09:44:14,U1029,Educated - Edition 3,Biography,4
+TXN00270,2024-04-25,14:28:09,U1990,The Pragmatic Programmer - Edition 3,Mystery,9
+TXN00202,2024-02-06,02:10:16,U1169,The Hobbit - Edition 2,Children,5
+TXN00162,2024-11-29,09:50:00,U1630,The Pragmatic Programmer - Edition 2,Technology,5
+TXN00044,2024-08-12,18:50:39,U1462,Sapiens - Edition 2,History,5
+TXN00218,2024-07-30,01:58:24,U1192,The Pragmatic Programmer - Edition 1,Mystery,10
+TXN00191,2024-09-24,13:50:56,U1461,The Girl with the Dragon Tattoo - Edition 2,Biography,3
+TXN00260,2024-12-17,01:47:08,U1932,The Power of Habit - Edition 3,Technology,7
+TXN00106,2024-09-23,19:36:15,U1703,How to Win Friends and Influence People - Edition 1,History,7
+TXN00054,2024-07-25,12:21:13,U1819,Sapiens - Edition 1,History,12
+TXN00002,2024-04-24,05:04:49,U1754,Sapiens - Edition 1,Self-Help,7
+TXN00050,2024-10-19,20:58:45,U1484,Atomic Habits - Edition 1,Technology,5
+TXN00081,2024-05-19,10:15:30,U1619,The Alchemist - Edition 2,Mystery,7
+TXN00206,2024-11-02,01:27:04,U1910,The Girl with the Dragon Tattoo - Edition 1,Mystery,11
+TXN00035,2024-11-23,18:29:00,U1623,The Alchemist - Edition 1,Science,14
+TXN00264,2024-06-07,16:02:59,U1034,The Power of Habit - Edition 2,Mystery,12
+TXN00092,2024-10-13,14:47:44,U1997,The Subtle Art of Not Giving a F*ck - Edition 1,Science,10
+TXN00053,2024-12-10,23:47:29,U1661,Sapiens - Edition 1,Fiction,4
+TXN00265,2024-03-08,03:16:53,U1931,The Hobbit - Edition 1,Mystery,10
+TXN00242,2024-12-11,19:25:42,U1389,The Hobbit - Edition 3,Technology,3
+TXN00014,2024-12-04,08:17:51,U1791,The Hobbit - Edition 1,Non-Fiction,3
+TXN00089,2024-10-09,05:23:30,U1440,Sapiens - Edition 3,Fiction,6
+TXN00274,2024-02-25,08:30:47,U1482,The Silent Patient - Edition 2,Children,5
+TXN00167,2024-06-15,06:37:14,U1499,The Alchemist - Edition 2,Mystery,9
+TXN00344,2024-08-11,21:26:24,U1410,The Pragmatic Programmer - Edition 1,Non-Fiction,9
+TXN00135,2024-07-18,21:15:56,U1968,How to Win Friends and Influence People - Edition 3,Fiction,6
+TXN00307,2024-06-22,16:30:41,U1408,"Thinking, Fast and Slow - Edition 3",Non-Fiction,11
+TXN00336,2024-09-11,15:40:46,U1179,Sapiens - Edition 3,Fantasy,7
+TXN00244,2024-11-19,10:27:47,U1232,Deep Work - Edition 3,Fantasy,9
+TXN00055,2024-04-08,06:55:31,U1549,The Girl with the Dragon Tattoo - Edition 2,Science,6
+TXN00051,2024-07-27,06:55:57,U1096,Sapiens - Edition 1,Fantasy,12
+TXN00175,2024-08-05,20:02:20,U1338,Brief Answers to the Big Questions - Edition 2,Technology,8
+TXN00190,2024-11-06,21:42:15,U1809,The Subtle Art of Not Giving a F*ck - Edition 1,History,10
+TXN00348,2024-11-26,05:22:38,U1241,Sapiens - Edition 1,Science,8
+TXN00188,2024-03-18,05:25:55,U1830,The Power of Habit - Edition 1,Biography,7
+TXN00170,2024-05-03,14:47:51,U1500,The Pragmatic Programmer - Edition 3,History,11
+TXN00059,2024-05-01,06:03:18,U1416,Clean Code - Edition 2,Technology,3
+TXN00049,2024-05-22,17:40:24,U1219,The Pragmatic Programmer - Edition 2,Science,3
+TXN00236,2024-12-05,23:44:21,U1155,Clean Code - Edition 2,Fiction,11
+TXN00253,2024-08-26,10:28:20,U1693,The Pragmatic Programmer - Edition 2,Science,6
+TXN00022,2024-04-18,20:39:01,U1897,The Hobbit - Edition 3,History,4
+TXN00314,2024-01-27,10:28:20,U1614,The Hobbit - Edition 2,Mystery,13
+TXN00161,2024-12-28,05:34:12,U1445,Educated - Edition 3,Self-Help,7
+TXN00277,2024-11-28,14:51:56,U1119,Sapiens - Edition 3,Fiction,8
+TXN00192,2024-10-28,15:36:47,U1312,The Power of Habit - Edition 1,Children,5
+TXN00294,2024-05-15,01:54:28,U1129,"Thinking, Fast and Slow - Edition 3",Self-Help,6
+TXN00258,2024-10-21,10:46:20,U1716,The Hobbit - Edition 1,Fiction,7
+TXN00309,2024-07-10,05:33:26,U1703,Clean Code - Edition 1,Non-Fiction,4
+TXN00150,2024-03-19,08:41:06,U1129,Clean Code - Edition 1,Non-Fiction,9
+TXN00131,2024-06-12,19:39:58,U1082,Sapiens - Edition 3,Science,8
+TXN00152,2024-07-07,06:06:32,U1620,The Power of Habit - Edition 3,Non-Fiction,7
+TXN00100,2024-06-28,23:21:20,U1521,"Thinking, Fast and Slow - Edition 2",Self-Help,7
+TXN00088,2024-10-06,01:18:42,U1854,Brief Answers to the Big Questions - Edition 3,Children,10
+TXN00331,2024-02-26,10:18:45,U1694,How to Win Friends and Influence People - Edition 2,Children,10
+TXN00215,2024-10-08,01:20:09,U1465,Deep Work - Edition 3,Mystery,5
+TXN00122,2024-02-24,15:28:44,U1224,Educated - Edition 3,Self-Help,4
+TXN00350,2024-12-01,02:44:36,U1181,The Subtle Art of Not Giving a F*ck - Edition 2,Technology,8
+TXN00021,2024-01-17,11:29:07,U1410,Atomic Habits - Edition 3,Non-Fiction,10
+TXN00189,2024-02-13,09:02:10,U1121,The Pragmatic Programmer - Edition 3,Fantasy,8
+TXN00072,2024-05-02,09:40:14,U1405,Sapiens - Edition 3,Biography,11
+TXN00107,2024-07-05,15:42:11,U1071,How to Win Friends and Influence People - Edition 1,Mystery,4
+TXN00271,2024-02-16,14:21:57,U1014,Atomic Habits - Edition 2,Self-Help,5
+TXN00349,2024-05-11,07:10:56,U1177,The Power of Habit - Edition 3,Science,5
+TXN00103,2024-08-10,12:35:09,U1746,The Hobbit - Edition 3,Fantasy,8
